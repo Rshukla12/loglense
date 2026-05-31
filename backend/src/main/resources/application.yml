@@ -1,0 +1,28 @@
+micronaut:
+  application:
+    name: loglense
+  server:
+    port: 8080
+  metrics:
+    enabled: true
+    export:
+      prometheus:
+        enabled: true
+        step: PT1M
+
+elasticsearch:
+  host: ${ES_HOST:localhost}
+  port: ${ES_PORT:9200}
+  scheme: ${ES_SCHEME:http}
+  index-alias: ${ES_INDEX_ALIAS:logs-write}
+
+ollama:
+  url: ${OLLAMA_URL:http://localhost:11434}
+  embed-model: ${OLLAMA_EMBED_MODEL:nomic-embed-text}
+  chat-model: ${OLLAMA_CHAT_MODEL:qwen3:8b}
+  context-window: ${OLLAMA_CONTEXT_WINDOW:8192}
+
+logger:
+  levels:
+    io.loglense: ${LOG_LEVEL:INFO}
+    co.elastic.clients: WARN

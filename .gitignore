@@ -1,0 +1,23 @@
+# Build
+build/
+.gradle/
+*.class
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Env
+.env
+.env.local

@@ -1,0 +1,6 @@
+elasticsearch:
+  host: localhost
+  port: 9200
+
+ollama:
+  url: http://localhost:9999
